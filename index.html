@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+    <meta name="theme-color" content="#e6ddd0" />
+    <title>Sofa Pro · Urban Company</title>
+    <link rel="preload" href="./fonts/OpenSauceOne-Bold.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="./fonts/OpenSauceOne-Regular.woff2" as="font" type="font/woff2" crossorigin />
+    <script type="module" crossorigin src="./assets/index-DmfXUnSm.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-ByBnQUDd.css">
+  </head>
+  <body>
+    <canvas id="c"></canvas>
+    <div id="grade"></div>
+    <div id="ui">
+      <div id="hud" class="hidden">
+        <div class="hud-head">
+          <div id="hudPic" class="hud-pic hidden"></div>
+          <div class="hud-txt"><span id="stepChip"></span><div id="hudTitle"></div></div>
+          <button id="skipBtn" class="skip hidden">Skip</button>
+        </div>
+        <div class="track" id="track"><span class="seg now"><i id="barFill"></i></span></div>
+        <div id="objective"></div>
+      </div>
+      <div id="pins"></div>
+      <div id="reticle" class="hidden"></div>
+      <div id="toast"></div>
+      <div id="hint"></div>
+      <div id="controls" class="hidden">
+        <button id="camL" class="round" aria-label="Move left"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M14.5 5.5 8 12l6.5 6.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+        <div class="mid">
+          <button id="missBtn" class="pill hidden"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3" fill="currentColor" stroke="none"/></svg><span>What’s left</span></button>
+          <button id="finishBtn" class="pill dark hidden">Finish</button>
+        </div>
+        <button id="camR" class="round" aria-label="Move right"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M9.5 5.5 16 12l-6.5 6.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+      </div>
+      <div id="clock" class="hidden"></div>
+      <div id="sheetWrap" class="hidden"><div id="sheet"></div></div>
+      <div id="start">
+        <div class="start-card">
+          <div class="brand"><span class="uc">UC</span>Urban Company</div>
+          <h1>Sofa Pro</h1>
+          <p>Clean a stained sofa. Then coat it so spills bead off.</p>
+          <div class="meta"><span>4 min</span><span>Sound on</span></div>
+          <button class="btn" id="startBtn">Start the job</button>
+        </div>
+      </div>
+      <div id="cart" class="hidden"></div>
+    </div>
+  </body>
+</html>
